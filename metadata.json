@@ -1,0 +1,5 @@
+{
+  "name": "RS-AI Orchestrator",
+  "description": "Sistem Manajemen Rumah Sakit berbasis AI Agen Hierarkis dengan kemampuan routing cerdas dan eksekusi tugas deterministik.",
+  "requestFramePermissions": []
+}
